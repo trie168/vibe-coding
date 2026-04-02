@@ -1,0 +1,28 @@
+1.
+
+Buatkan issue.md, berisi planing untuk membuat ini:
+
+Buat project baru di folder ini
+
+menggunakan Bun
+
+dan gunakan dependency:
+- ElysiaJS
+- Drizzle
+- MariaDB
+
+jangan terlalu low level atau detail
+
+cukup instruksikan secara high level
+
+nanti dokumen planning nya akan digunakan programmer atau model yang lebih murah untuk di implementasikan
+
+2.
+
+submit issue.md
+sebagai github issue baru
+
+3.
+
+kerjakan github issue:
+https://github.com/trie168/vibe-coding/issues/2
